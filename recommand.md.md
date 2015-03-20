@@ -1,5 +1,5 @@
 ###阳老推荐###
-* [阳老推荐的中文写作规范](https://github.com/cellier/chinese-copywriting-guidelines)
+* [中文写作规范](https://github.com/cellier/chinese-copywriting-guidelines)
 
 ###大妈推荐
 * [如何提问?才对世界有帮助!](http://blog.zhgdg.org/2014-10/dm34-how2ask/)
