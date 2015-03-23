@@ -1,0 +1,1 @@
+[git push origin master](https://github.com/fengguang22/pythoncamp0/wiki/git-push-origin-master)
